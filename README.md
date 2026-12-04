@@ -1,5 +1,7 @@
 # Director Storyboard GitHub V3
 
+**Workflow snapshot** 2026-07-09 UTC+8 (`0fada9f`). **Engineering check** 2026-12-03 (Los Angeles), covering shot routing, template coverage and referenced files. Run `make verify` at the repository root. Live support for prompt controls, reference images and clip lengths awaits verification for each model version.
+
 Director Storyboard GitHub V3 is a Codex skill for turning scripts, story ideas, scene notes, or reference images into structured AI-video production packages.
 
 It is designed for Seedance, Higgsfield, Jimeng, KIE, GPT Image, and similar image/video workflows. The skill does not try to be a one-line prompt generator. It works like a small director workflow: it asks for missing high-impact choices, builds a visual bible, plans reference assets, routes each shot through Markdown templates, and then outputs structured video prompts or an editable HTML shotlist.

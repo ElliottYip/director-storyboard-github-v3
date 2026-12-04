@@ -5,6 +5,8 @@ description: Maximum-quality AI video director skill for Seedance, Jimeng, GPT I
 
 # Director Storyboard GitHub V3
 
+**Workflow snapshot** 2026-07-09 UTC+8 (`0fada9f`). Live support for prompt controls, reference images and clip lengths awaits verification for each model version.
+
 Create production-ready AI-video packages with deterministic structure. V3 keeps V2's visual bible / reference role / shot-ready gates, adds a Markdown RAG layer for video prompt generation so complex prompts are assembled from shot-type templates instead of free-form improvisation, and can package final prompts into an editable director shotlist when the user needs a shooting/generation checklist.
 
 Default to **maximum quality**, not quick drafting.
